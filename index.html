@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magang UDB - Sistem Manajemen Magang Universitas Duta Bangsa</title>
+    <meta name="description" content="Program magang terintegrasi Universitas Duta Bangsa Surakarta. Kelola magang mahasiswa dengan sistem digital yang efisien.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-brand">
+                <span class="brand-icon material-icons-outlined">school</span>
+                <span class="brand-text">Magang<strong>UDB</strong></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#program">Program</a></li>
+                <li><a href="#posisi">Posisi</a></li>
+                <li><a href="#benefit">Benefit</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://magang-udb.vercel.app/login" class="btn btn-outline">Login</a>
+                <a href="https://magang-udb.vercel.app/login" class="btn btn-primary">Daftar Magang</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span class="material-icons-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">🎓 Program Magang 2025/2026</span>
+                <h1>Wujudkan Karir Impianmu Melalui <span class="gradient-text">Magang Berkualitas</span></h1>
+                <p class="hero-desc">Sistem manajemen magang terintegrasi Universitas Duta Bangsa Surakarta. Temukan posisi magang terbaik, kelola progress, dan raih pengalaman industri nyata.</p>
+                <div class="hero-cta">
+                    <a href="https://magang-udb.vercel.app/login" class="btn btn-primary btn-lg">
+                        <span class="material-icons-outlined">rocket_launch</span>
+                        Mulai Magang
+                    </a>
+                    <a href="#program" class="btn btn-ghost btn-lg">
+                        <span class="material-icons-outlined">info</span>
+                        Pelajari Lebih Lanjut
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="500">0</span>+
+                        <span class="stat-label">Mahasiswa Magang</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span>+
+                        <span class="stat-label">Mitra Industri</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="95">0</span>%
+                        <span class="stat-label">Tingkat Kepuasan</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card card-1">
+                    <span class="material-icons-outlined">work</span>
+                    <span>Posisi Tersedia</span>
+                    <strong>120+</strong>
+                </div>
+                <div class="hero-card card-2">
+                    <span class="material-icons-outlined">trending_up</span>
+                    <span>Progress Tracking</span>
+                    <strong>Real-time</strong>
+                </div>
+                <div class="hero-card card-3">
+                    <span class="material-icons-outlined">verified</span>
+                    <span>Sertifikat</span>
+                    <strong>Digital</strong>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,80 1440,60 L1440,120 L0,120 Z" fill="var(--bg-primary)"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Program Section -->
+    <section class="section" id="program">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Tentang Program</span>
+                <h2>Sistem Magang <span class="gradient-text">Terintegrasi</span></h2>
+                <p>Platform digital untuk mengelola seluruh proses magang mahasiswa UDB, dari pendaftaran hingga evaluasi akhir.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <span class="material-icons-outlined">assignment</span>
+                    </div>
+                    <h3>Pendaftaran Online</h3>
+                    <p>Daftar magang secara digital tanpa ribet. Pilih posisi, upload dokumen, dan tunggu persetujuan.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <span class="material-icons-outlined">monitoring</span>
+                    </div>
+                    <h3>Monitoring Progress</h3>
+                    <p>Pantau perkembangan magang secara real-time. Logbook harian, laporan mingguan, dan evaluasi berkala.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <span class="material-icons-outlined">groups</span>
+                    </div>
+                    <h3>Multi-Role Access</h3>
+                    <p>Akses berbeda untuk mahasiswa, dosen pembimbing, supervisor industri, dan admin prodi.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <span class="material-icons-outlined">workspace_premium</span>
+                    </div>
+                    <h3>Sertifikat Digital</h3>
+                    <p>Dapatkan sertifikat magang digital yang terverifikasi setelah menyelesaikan program.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <span class="material-icons-outlined">analytics</span>
+                    </div>
+                    <h3>Dashboard Analytics</h3>
+                    <p>Visualisasi data magang lengkap untuk pengambilan keputusan yang lebih baik.</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon">
+                        <span class="material-icons-outlined">notifications_active</span>
+                    </div>
+                    <h3>Notifikasi Otomatis</h3>
+                    <p>Reminder deadline, update status, dan pengumuman penting langsung ke email dan dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Posisi Section -->
+    <section class="section section-alt" id="posisi">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Posisi Magang</span>
+                <h2>Temukan Posisi <span class="gradient-text">Terbaikmu</span></h2>
+                <p>Berbagai posisi magang dari mitra industri terpercaya yang siap menerima mahasiswa UDB.</p>
+            </div>
+            <div class="positions-grid">
+                <div class="position-card" data-aos>
+                    <div class="position-header">
+                        <span class="position-icon material-icons-outlined">code</span>
+                        <span class="position-tag">IT</span>
+                    </div>
+                    <h3>Software Developer</h3>
+                    <p>Pengembangan aplikasi web dan mobile menggunakan teknologi terkini.</p>
+                    <div class="position-meta">
+                        <span><span class="material-icons-outlined">location_on</span> Solo & Remote</span>
+                        <span><span class="material-icons-outlined">schedule</span> 3-6 Bulan</span>
+                    </div>
+                </div>
+                <div class="position-card" data-aos>
+                    <div class="position-header">
+                        <span class="position-icon material-icons-outlined">palette</span>
+                        <span class="position-tag">Desain</span>
+                    </div>
+                    <h3>UI/UX Designer</h3>
+                    <p>Desain antarmuka pengguna dan pengalaman digital yang menarik.</p>
+                    <div class="position-meta">
+                        <span><span class="material-icons-outlined">location_on</span> Solo</span>
+                        <span><span class="material-icons-outlined">schedule</span> 3-6 Bulan</span>
+                    </div>
+                </div>
+                <div class="position-card" data-aos>
+                    <div class="position-header">
+                        <span class="position-icon material-icons-outlined">campaign</span>
+                        <span class="position-tag">Marketing</span>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Strategi pemasaran digital, SEO, social media, dan content marketing.</p>
+                    <div class="position-meta">
+                        <span><span class="material-icons-outlined">location_on</span> Solo & Remote</span>
+                        <span><span class="material-icons-outlined">schedule</span> 3-6 Bulan</span>
+                    </div>
+                </div>
+                <div class="position-card" data-aos>
+                    <div class="position-header">
+                        <span class="position-icon material-icons-outlined">account_balance</span>
+                        <span class="position-tag">Bisnis</span>
+                    </div>
+                    <h3>Business Analyst</h3>
+                    <p>Analisis proses bisnis, requirement gathering, dan dokumentasi sistem.</p>
+                    <div class="position-meta">
+                        <span><span class="material-icons-outlined">location_on</span> Solo</span>
+                        <span><span class="material-icons-outlined">schedule</span> 3-6 Bulan</span>
+                    </div>
+                </div>
+                <div class="position-card" data-aos>
+                    <div class="position-header">
+                        <span class="position-icon material-icons-outlined">storage</span>
+                        <span class="position-tag">IT</span>
+                    </div>
+                    <h3>Data Engineer</h3>
+                    <p>Pengelolaan data, ETL pipeline, dan visualisasi data untuk insight bisnis.</p>
+                    <div class="position-meta">
+                        <span><span class="material-icons-outlined">location_on</span> Remote</span>
+                        <span><span class="material-icons-outlined">schedule</span> 3-6 Bulan</span>
+                    </div>
+                </div>
+                <div class="position-card" data-aos>
+                    <div class="position-header">
+                        <span class="position-icon material-icons-outlined">security</span>
+                        <span class="position-tag">IT</span>
+                    </div>
+                    <h3>Cyber Security</h3>
+                    <p>Keamanan jaringan, penetration testing, dan audit keamanan sistem.</p>
+                    <div class="position-meta">
+                        <span><span class="material-icons-outlined">location_on</span> Solo</span>
+                        <span><span class="material-icons-outlined">schedule</span> 3-6 Bulan</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="https://magang-udb.vercel.app/login" class="btn btn-primary btn-lg">Lihat Semua Posisi</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefit Section -->
+    <section class="section" id="benefit">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Keuntungan</span>
+                <h2>Mengapa Magang di <span class="gradient-text">UDB?</span></h2>
+                <p>Benefit yang kamu dapatkan selama mengikuti program magang terintegrasi.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item" data-aos>
+                    <div class="benefit-number">01</div>
+                    <div class="benefit-content">
+                        <h3>Pengalaman Industri Nyata</h3>
+                        <p>Bekerja langsung di perusahaan mitra dengan project dan tantangan sesungguhnya.</p>
+                    </div>
+                </div>
+                <div class="benefit-item" data-aos>
+                    <div class="benefit-number">02</div>
+                    <div class="benefit-content">
+                        <h3>Bimbingan Dosen & Mentor</h3>
+                        <p>Didampingi dosen pembimbing kampus dan supervisor profesional dari industri.</p>
+                    </div>
+                </div>
+                <div class="benefit-item" data-aos>
+                    <div class="benefit-number">03</div>
+                    <div class="benefit-content">
+                        <h3>Konversi SKS</h3>
+                        <p>Program magang dapat dikonversi menjadi SKS sesuai kurikulum MBKM.</p>
+                    </div>
+                </div>
+                <div class="benefit-item" data-aos>
+                    <div class="benefit-number">04</div>
+                    <div class="benefit-content">
+                        <h3>Networking Profesional</h3>
+                        <p>Bangun relasi dengan profesional industri dan alumni UDB yang sudah berkarir.</p>
+                    </div>
+                </div>
+                <div class="benefit-item" data-aos>
+                    <div class="benefit-number">05</div>
+                    <div class="benefit-content">
+                        <h3>Portfolio & Sertifikat</h3>
+                        <p>Kumpulkan portfolio project nyata dan sertifikat digital terverifikasi.</p>
+                    </div>
+                </div>
+                <div class="benefit-item" data-aos>
+                    <div class="benefit-number">06</div>
+                    <div class="benefit-content">
+                        <h3>Peluang Karir</h3>
+                        <p>Kesempatan direkrut langsung oleh perusahaan mitra setelah magang selesai.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="section section-alt" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Alur Proses</span>
+                <h2>Timeline <span class="gradient-text">Magang</span></h2>
+                <p>Langkah-langkah yang perlu kamu lalui dari pendaftaran hingga selesai magang.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-dot">
+                        <span class="material-icons-outlined">app_registration</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Pendaftaran</h3>
+                        <p>Buat akun, lengkapi profil, dan pilih posisi magang yang diminati.</p>
+                        <span class="timeline-period">Minggu 1-2</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-dot">
+                        <span class="material-icons-outlined">fact_check</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Seleksi & Penempatan</h3>
+                        <p>Review dokumen, wawancara, dan penempatan di perusahaan mitra.</p>
+                        <span class="timeline-period">Minggu 3-4</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-dot">
+                        <span class="material-icons-outlined">play_circle</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Pelaksanaan Magang</h3>
+                        <p>Mulai magang, isi logbook harian, dan ikuti bimbingan berkala.</p>
+                        <span class="timeline-period">Bulan 1-5</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-dot">
+                        <span class="material-icons-outlined">rate_review</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Evaluasi & Laporan</h3>
+                        <p>Submit laporan akhir, presentasi hasil, dan evaluasi dari supervisor.</p>
+                        <span class="timeline-period">Bulan 6</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-dot">
+                        <span class="material-icons-outlined">emoji_events</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Sertifikasi</h3>
+                        <p>Terima sertifikat digital dan konversi nilai SKS ke transkrip akademik.</p>
+                        <span class="timeline-period">Selesai</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="section" id="testimoni">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimoni</span>
+                <h2>Kata Mereka yang <span class="gradient-text">Sudah Magang</span></h2>
+                <p>Pengalaman langsung dari mahasiswa UDB yang telah menyelesaikan program magang.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos>
+                    <div class="testimonial-quote">"</div>
+                    <p>Sistem magang UDB sangat membantu saya dalam mengelola logbook dan berkomunikasi dengan dosen pembimbing. Prosesnya jadi lebih terstruktur.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AR</div>
+                        <div>
+                            <strong>Andi Rahmawan</strong>
+                            <span>Teknik Informatika 2022</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos>
+                    <div class="testimonial-quote">"</div>
+                    <p>Magang di perusahaan mitra UDB memberi saya pengalaman kerja nyata. Sekarang saya sudah diterima kerja di tempat magang saya dulu!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DS</div>
+                        <div>
+                            <strong>Dina Safitri</strong>
+                            <span>Sistem Informasi 2021</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos>
+                    <div class="testimonial-quote">"</div>
+                    <p>Platform ini memudahkan monitoring progress magang mahasiswa bimbingan saya. Dashboard analytics-nya sangat informatif.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">BP</div>
+                        <div>
+                            <strong>Budi Prasetyo, M.Kom</strong>
+                            <span>Dosen Pembimbing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">FAQ</span>
+                <h2>Pertanyaan yang <span class="gradient-text">Sering Ditanyakan</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-aos>
+                    <button class="faq-question">
+                        <span>Siapa saja yang bisa mendaftar magang?</span>
+                        <span class="material-icons-outlined faq-icon">expand_more</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Seluruh mahasiswa aktif Universitas Duta Bangsa yang telah menempuh minimal semester 5 dan memenuhi syarat akademik yang ditentukan prodi masing-masing.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question">
+                        <span>Berapa lama durasi magang?</span>
+                        <span class="material-icons-outlined faq-icon">expand_more</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Durasi magang standar adalah 3-6 bulan, disesuaikan dengan program MBKM dan kebutuhan mitra industri. Minimal 3 bulan untuk konversi 20 SKS.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question">
+                        <span>Apakah magang bisa dilakukan secara remote?</span>
+                        <span class="material-icons-outlined faq-icon">expand_more</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, beberapa posisi magang tersedia dalam mode remote atau hybrid, tergantung kebijakan perusahaan mitra. Informasi mode kerja tertera di setiap lowongan.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question">
+                        <span>Bagaimana sistem penilaian magang?</span>
+                        <span class="material-icons-outlined faq-icon">expand_more</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Penilaian berdasarkan: logbook harian (20%), laporan mingguan (20%), evaluasi supervisor (30%), dan laporan akhir + presentasi (30%). Semua tercatat di sistem.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question">
+                        <span>Apakah ada biaya pendaftaran?</span>
+                        <span class="material-icons-outlined faq-icon">expand_more</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tidak ada biaya pendaftaran. Program magang ini merupakan bagian dari kurikulum dan difasilitasi penuh oleh universitas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos>
+                <h2>Siap Memulai Perjalanan Magangmu?</h2>
+                <p>Daftar sekarang dan temukan posisi magang terbaik yang sesuai dengan minat dan keahlianmu.</p>
+                <div class="cta-buttons">
+                    <a href="https://magang-udb.vercel.app/login" class="btn btn-white btn-lg">
+                        <span class="material-icons-outlined">login</span>
+                        Login Sekarang
+                    </a>
+                    <a href="https://magang-udb.vercel.app/login" class="btn btn-outline-white btn-lg">
+                        <span class="material-icons-outlined">person_add</span>
+                        Daftar Baru
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-brand">
+                        <span class="brand-icon material-icons-outlined">school</span>
+                        <span class="brand-text">Magang<strong>UDB</strong></span>
+                    </a>
+                    <p>Sistem Manajemen Magang Terintegrasi Universitas Duta Bangsa Surakarta.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><span class="material-icons-outlined">photo_camera</span></a>
+                        <a href="#" aria-label="YouTube"><span class="material-icons-outlined">smart_display</span></a>
+                        <a href="#" aria-label="Email"><span class="material-icons-outlined">mail</span></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#program">Program</a></li>
+                        <li><a href="#posisi">Posisi Magang</a></li>
+                        <li><a href="#benefit">Benefit</a></li>
+                        <li><a href="#timeline">Timeline</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Akses</h4>
+                    <ul>
+                        <li><a href="https://magang-udb.vercel.app/login">Login Mahasiswa</a></li>
+                        <li><a href="https://magang-udb.vercel.app/login">Login Dosen</a></li>
+                        <li><a href="https://magang-udb.vercel.app/login">Login Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><span class="material-icons-outlined">location_on</span> Jl. Bhayangkara No.55, Surakarta</li>
+                        <li><span class="material-icons-outlined">phone</span> (0271) 719552</li>
+                        <li><span class="material-icons-outlined">mail</span> magang@udb.ac.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universitas Duta Bangsa Surakarta. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
